@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Type Conversion</h1>
+    <p id="n1"></p>
+    <p id="n2"></p>
+    <script>
+        var n1 = 100;
+        var n2 = 200;
+        document.getElementById("n1").innerHTML = n1+n2;
+        document.write(typeof(n1+n2));
+        document.write("<br>"); 
+        document.getElementById("n2").innerHTML = String(n1)+String(n2);
+        document.write(typeof(String(n1)+String(n2)));
+       document.write("<br>"); 
+    </script>
+</body>
+</html>
